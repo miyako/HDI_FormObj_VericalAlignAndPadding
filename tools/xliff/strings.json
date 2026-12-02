@@ -14,7 +14,7 @@
 		[
 			"HDI_Title",
 			"Adjust Vertical Alignment and Padding in My Text Area and Input Objects",
-			"テキストエリアと入力オブジェクトの垂直揃えとパディングを調整する"
+			"テキストエリアと入力オブジェクトの縦揃えとパディングを調整する"
 		],
 		[
 			"HDI_Info",
@@ -113,7 +113,7 @@
 		[
 			"HDI2_InputSample",
 			"This text shows how padding and vertical alignment position it inside the input. Try adjusting the padding and alignment controls to see how the text moves within the input area as you change each value. Keep experimenting with different combinations of settings until you get a feel for how each one affects the final layout of the text.",
-			"このテキストは、パディングと垂直揃えによって入力内のどこに配置されるかを示しています。パディングと揃えの設定を調整すると、テキストが入力領域内でどう動くかがわかります。さまざまな組み合わせを試して、それぞれの設定がテキストのレイアウトにどう影響するかをつかんでください。"
+			"このテキストは、パディングと縦揃えによって入力内のどこに配置されるかを示しています。パディングと揃えの設定を調整すると、テキストが入力領域内でどう動くかがわかります。さまざまな組み合わせを試して、それぞれの設定がテキストのレイアウトにどう影響するかをつかんでください。"
 		],
 		[
 			"HDI2_Title1",
@@ -123,7 +123,7 @@
 		[
 			"HDI2_Desc1",
 			"Text areas and input objects can now use padding and vertical alignment. These properties give you precise control over the space around text and where text sits inside its area.",
-			"テキストエリアと入力オブジェクトでパディングと垂直揃えが使えるようになりました。これらのプロパティにより、テキストの周囲のスペースと、テキストが領域内のどこに置かれるかを正確に制御できます。"
+			"テキストエリアと入力オブジェクトでパディングと縦揃えが使えるようになりました。これらのプロパティにより、テキストの周囲のスペースと、テキストが領域内のどこに置かれるかを正確に制御できます。"
 		],
 		[
 			"HDI2_Title2",
@@ -143,7 +143,7 @@
 		[
 			"HDI2_Desc3",
 			"The following tabs show how padding and vertical alignment affect text areas and input objects, and provide examples you can play with to better visualize what's possible.",
-			"以降のタブでは、パディングと垂直揃えがテキストエリアと入力オブジェクトにどう影響するかを紹介します。実際に操作できる例もあり、何ができるのかを確かめられます。"
+			"以降のタブでは、パディングと縦揃えがテキストエリアと入力オブジェクトにどう影響するかを紹介します。実際に操作できる例もあり、何ができるのかを確かめられます。"
 		],
 		[
 			"HDI2_PageTitle2",
@@ -178,7 +178,7 @@
 		[
 			"HDI2_PropListDesc",
 			"Use the Property List in the Form editor to set Padding and Vertical Alignment visually, without writing any code.",
-			"フォームエディターのプロパティリストを使えば、コードを書かずにパディングと垂直揃えを視覚的に設定できます。"
+			"フォームエディターのプロパティリストを使えば、コードを書かずにパディングと縦揃えを視覚的に設定できます。"
 		],
 		[
 			"HDI2_CommandsTitle",
@@ -193,7 +193,7 @@
 		[
 			"HDI2_PageTitle3",
 			"PADDING & VERTICAL ALIGNMENT",
-			"パディングと垂直揃え"
+			"パディングと縦揃え"
 		],
 		[
 			"HDI2_PaddingTitle",
@@ -203,12 +203,12 @@
 		[
 			"HDI2_PaddingDesc",
 			"With padding and vertical alignment, you can now precisely position text within text area objects and adjust the spacing on all four sides.",
-			"パディングと垂直揃えにより、テキストエリアオブジェクト内のテキスト位置を正確に指定し、4 辺すべてのスペースを調整できるようになりました。"
+			"パディングと縦揃えにより、テキストエリアオブジェクト内のテキスト位置を正確に指定し、4 辺すべてのスペースを調整できるようになりました。"
 		],
 		[
 			"HDI2_StaticTextSample",
 			"This text shows how padding and vertical alignment position it inside the text area.",
-			"このテキストは、パディングと垂直揃えによってテキストエリア内のどこに配置されるかを示しています。"
+			"このテキストは、パディングと縦揃えによってテキストエリア内のどこに配置されるかを示しています。"
 		],
 		[
 			"HDI2_AlignTitle",
@@ -218,7 +218,7 @@
 		[
 			"HDI2_AlignDesc",
 			"Input objects also support padding and vertical alignment, useful for spacing text from the borders or making room for icons like the ones shown here.",
-			"入力オブジェクトもパディングと垂直揃えに対応しています。テキストを枠から離したり、ここに示すようなアイコンのスペースを確保したりするのに便利です。"
+			"入力オブジェクトもパディングと縦揃えに対応しています。テキストを枠から離したり、ここに示すようなアイコンのスペースを確保したりするのに便利です。"
 		],
 		[
 			"HDI2_LabelTop",
@@ -243,12 +243,12 @@
 		[
 			"HDI2_LabelHorizontalAlign",
 			"Horizontal Align",
-			"水平揃え"
+			"横揃え"
 		],
 		[
 			"HDI2_LabelVerticalAlign",
 			"Vertical Align",
-			"垂直揃え"
+			"縦揃え"
 		],
 		[
 			"HDI2_LabelPaddingOptions",

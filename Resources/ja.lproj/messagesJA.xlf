@@ -4,7 +4,7 @@
 		<body>
 			<trans-unit id="HDI_Title" resname="HDI_Title">
 				<source>Adjust Vertical Alignment and Padding in My Text Area and Input Objects</source>
-				<target>テキストエリアと入力オブジェクトの垂直揃えとパディングを調整する</target>
+				<target>テキストエリアと入力オブジェクトの縦揃えとパディングを調整する</target>
 			</trans-unit>
 			<trans-unit id="HDI_Info" resname="HDI_Info">
 				<source>Form Objects Feature</source>

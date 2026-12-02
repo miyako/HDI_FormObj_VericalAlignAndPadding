@@ -526,7 +526,7 @@
           "text": ":xliff:HDI2_PaddingTitle",
           "top": 125,
           "left": 134,
-          "width": 120,
+          "width": 160,
           "height": 25,
           "fontFamily": "Arial",
           "class": "section-title-green"
